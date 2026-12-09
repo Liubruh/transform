@@ -1,0 +1,25 @@
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Node.js
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Uploaded user files
+backend/uploads/*
+!backend/uploads/.gitkeep
